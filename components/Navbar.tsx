@@ -83,6 +83,10 @@ export default function Navbar() {
                             <Link href="/admin/products">Product</Link>
                       
                         </li>
+                        <li>
+                            <Link href="/admin/blogs">เพิ่มข้อความ</Link>
+                      
+                        </li>
                     </>   
                     )}
 
